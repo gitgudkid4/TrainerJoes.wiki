@@ -8,4 +8,5 @@
 
 ### Profile Page
 
-![wireframe 3](https://github.com/user-attachments/assets/544047a6-a81f-4727-b0cb-cd06ee73e209)
+![profile page](https://github.com/user-attachments/assets/21f7fbb5-cfca-45e0-89f7-6b230861fee6)
+
